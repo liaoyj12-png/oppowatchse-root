@@ -1,0 +1,10 @@
+# binaries that must be fetched from the upstream project
+*.apk
+*.img
+magiskpolicy_arm32
+ea0.*
+
+# local artifacts
+backup/
+hunt_log.txt
+*.log
